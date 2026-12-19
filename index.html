@@ -301,6 +301,14 @@ footer img{width:24px;height:24px;object-fit:cover;border-radius:7px;vertical-al
 <div><span>Extra yearly money</span><b id="dArr">+EUR 995</b></div>
 <div><span>Break-even paying</span><b id="breakeven">3.76%</b></div>
 </div>
+<div class="calcfoot" style="border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:10px"><b>Story and conclusion:</b> <span id="calcStory">Group invites bring more lifters, so yearly revenue (ARR) rises by EUR 995 for every 10,000 inviters. Revenue per new lifter (ARPU) stays about EUR 4.00/year, because the paying share stays 10%. ARPU rises only if group progress makes more people pay for Pro.</span>
+<div style="margin-top:12px"><b style="font-size:13px">Yearly revenue (ARR) per 10,000 inviters</b>
+<div class="bar-row"><span>Today: invite 1 friend</span><div class="bar"><i id="arrBarC" style="width:37.6%"></i></div><b id="arrC2">EUR 599</b></div>
+<div class="bar-row"><span class="groupLabel">Group challenge: invite 3 friends</span><div class="bar prop"><i id="arrBarP" style="width:100%"></i></div><b id="arrP2">EUR 1,594</b></div>
+<b style="font-size:13px;display:block;margin-top:10px">Revenue per new lifter (ARPU) per year</b>
+<div class="bar-row"><span>Today: invite 1 friend</span><div class="bar"><i id="arpuBarC" style="width:100%"></i></div><b id="arpuC">EUR 4.00</b></div>
+<div class="bar-row"><span class="groupLabel">Group challenge: invite 3 friends</span><div class="bar prop"><i id="arpuBarP" style="width:100%"></i></div><b id="arpuP">EUR 4.00</b></div>
+<p style="font-size:12px;margin:8px 0 0">How calculated: ARR = new lifters × paying share × EUR 39.99/year. ARPU = ARR ÷ new lifters.</p></div></div>
 <div class="calcfoot"><b>How to read this:</b><div class="flowline" style="margin:10px 0"><span class="pill">10,000 people invite friends</span><span class="arr">→</span><span class="pill">Some friends do workout one</span><span class="arr">→</span><span class="pill good">New lifters</span><span class="arr">→</span><span class="pill good">Some pay for Pro</span></div>More friends invited means more first workouts. Some of those new lifters later pay, and that is the extra yearly money above. Example only: it does not count people who leave, block invites, mute notifications, or would have joined anyway. Replace these inputs with Symmetry's real invite rate, install-to-first-workout rate, and day-30 paying rate to turn this into an estimate.<br><b>Extra invites sent: <span id="dInv">+20,000</span></b> more messages than today, so the test must also prove it is not spammy.</div>
 </div></div></section>
 
@@ -538,6 +546,15 @@ function calc(){
  $("dArr").textContent=(moneyGroup>=moneyToday?"+":"-")+fmt(Math.abs(moneyGroup-moneyToday));
  $("dInv").textContent=(invitedGroup>=invitedToday?"+":"")+num(invitedGroup-invitedToday);
  $("breakeven").textContent=newGroup>0?(moneyToday/(newGroup*price*12)*100).toFixed(2)+"%":"N/A";
+ const arpuToday=newToday>0?moneyToday/newToday:0, arpuGroup=newGroup>0?moneyGroup/newGroup:0;
+ const arrWord=moneyGroup>=moneyToday?"rises by "+fmt(moneyGroup-moneyToday):"falls by "+fmt(moneyToday-moneyGroup);
+ const arpuWord=Math.abs(arpuGroup-arpuToday)<0.05?"stays about EUR "+arpuGroup.toFixed(2)+"/year, because the paying share does not change":(arpuGroup>arpuToday?"rises from EUR "+arpuToday.toFixed(2)+" to EUR "+arpuGroup.toFixed(2)+"/year, because more new lifters pay":"falls from EUR "+arpuToday.toFixed(2)+" to EUR "+arpuGroup.toFixed(2)+"/year, because fewer new lifters pay");
+ $("calcStory").textContent="Group invites bring "+(newGroup>=newToday?"more":"fewer")+" lifters, so yearly revenue (ARR) "+arrWord+" for every 10,000 inviters. Revenue per new lifter (ARPU) "+arpuWord+". ARPU rises only if group progress makes more people pay for Pro.";
+ $("arrC2").textContent=fmt(moneyToday);$("arrP2").textContent=fmt(moneyGroup);
+ $("arrBarC").style.width=(moneyToday/maxMoney*100)+"%";$("arrBarP").style.width=(moneyGroup/maxMoney*100)+"%";
+ const maxArpu=Math.max(arpuToday,arpuGroup,0.01);
+ $("arpuC").textContent="EUR "+arpuToday.toFixed(2);$("arpuP").textContent="EUR "+arpuGroup.toFixed(2);
+ $("arpuBarC").style.width=(arpuToday/maxArpu*100)+"%";$("arpuBarP").style.width=(arpuGroup/maxArpu*100)+"%";
  Object.entries(PRESETS).forEach(([name,pr])=>{
   const lifters=senders*pr.invP*pr.newP/100, revenue=lifters*pr.payP/100*price*12;
   const du=lifters-newToday, dr=revenue-moneyToday;
