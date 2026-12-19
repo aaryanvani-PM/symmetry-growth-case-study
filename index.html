@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="One workout. Two lifters. A Symmetry viral growth case study by Aryan Vani.">
+<title>One workout. Two lifters. | A Symmetry growth study by Aryan Vani</title>
+<style>
+:root{--bg:#0c0d10;--surface:#17191f;--surface2:#1e212a;--line:#2e323e;--ink:#f6f7fb;--mut:#b3b8c6;--blue:#a1b4ff;--accent:#5575ff;--gold:#f1ce86;--green:#9ee9b4;--red:#ff9c9c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:var(--blue)}button,input{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.shell{width:min(1120px,calc(100% - 40px));margin:auto}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.brand{display:flex;gap:11px;align-items:center;font-weight:750}.brand img{width:42px;height:42px;border-radius:12px}
+.label{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);font-weight:700}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:42px;align-items:center;padding:52px 0 40px}
+h1{font-size:clamp(42px,6.5vw,78px);line-height:1.02;letter-spacing:-.05em;margin:12px 0 18px}h1 em{font-style:normal;color:var(--blue)}
+h2{font-size:clamp(27px,3.4vw,40px);letter-spacing:-.035em;line-height:1.12;margin:8px 0 14px}h3{margin:0 0 8px;line-height:1.3}
+.intro{font-size:19px;color:var(--mut);max-width:620px}.byline{margin-top:20px;color:var(--mut)}
+.herofig{margin:0}.herofig img{width:100%;border-radius:22px;border:1px solid var(--line);display:block}
+figcaption{font-size:12px;color:var(--mut);margin-top:8px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:8px 0 34px}
+.stat,.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:19px}
+.stat b{font-size:32px;letter-spacing:-.04em;display:block}.stat span,.card p{color:var(--mut)}
+.section{padding:38px 0;border-top:1px solid var(--line)}
+.tabs{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0}
+.tab,.chipbtn{background:var(--surface2);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:9px 15px;font-weight:650}
+.tab[aria-selected="true"],.chipbtn[aria-pressed="true"]{background:#2a3468;border-color:#8096ff}
+.proto{display:grid;grid-template-columns:360px 1fr;gap:34px;align-items:start}
+.phone{width:min(340px,100%);height:600px;margin:auto;background:#07080a;border:1px solid #454b5c;border-radius:36px;padding:16px;display:flex;flex-direction:column;box-shadow:0 18px 50px #0008}
+.screenbar{display:flex;justify-content:space-between;color:var(--mut);font-size:12px}
+.sbrand{display:flex;align-items:center;gap:8px;font-weight:750;margin:16px 0}.sbrand img{width:26px;height:26px;border-radius:7px}
+.plan{margin-left:auto;font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--mut)}
+.plan.pro{color:#111;background:var(--gold);border-color:var(--gold);font-weight:800}
+.phone h3{font-size:27px;letter-spacing:-.035em}
+.panel{background:var(--surface2);border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0}
+.panel p{color:var(--mut);margin:6px 0 0}.big{font-size:30px;font-weight:800;letter-spacing:-.03em}
+.progress{height:8px;background:#303644;border-radius:99px;overflow:hidden;margin:10px 0}.progress i{display:block;height:100%;background:var(--accent)}
+.days{display:flex;gap:6px;margin:12px 0}.days span{flex:1;text-align:center;background:#262b38;border-radius:8px;padding:7px 0;font-size:12px}.days span.on{background:var(--accent);font-weight:800}
+.spacer{flex:1}.actions{display:grid;gap:9px;margin-top:14px}
+.btn{border:1px solid var(--line);border-radius:13px;padding:13px;background:var(--surface2);color:var(--ink);font-weight:750}
+.btn.primary{background:#eef1ff;color:#111;border-color:#eef1ff}.btn.ghost{background:transparent;color:var(--mut)}
+.navrow{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:12px;margin-top:14px;color:var(--mut);font-size:12px}
+.note{font-size:13px;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.metric{background:#20294d;border:1px solid #46579b;border-radius:16px;padding:20px;margin-top:14px}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.field{margin:0 0 14px}.field label{display:block;font-size:13px;color:var(--mut);margin-bottom:5px}
+.field input{width:100%;background:#0f1116;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:11px}
+.bar{height:22px;background:#262b38;border-radius:8px;overflow:hidden;margin:6px 0 14px}.bar i{display:block;height:100%;background:var(--accent)}
+.bar.prop i{background:var(--green)}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.kpi{background:var(--surface2);border-radius:14px;padding:15px}.kpi b{font-size:23px;display:block}
+.store{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:16px;align-items:start}
+.store figure{margin:0}.store img{width:100%;height:430px;object-fit:cover;object-position:top;border-radius:18px;border:1px solid var(--line);display:block}
+.comp{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.comp .card img{width:48px;height:48px;border-radius:12px}
+.comphead{display:flex;gap:12px;align-items:center;margin-bottom:12px}.comphead small{color:var(--mut);display:block}
+.take{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
+footer{padding:34px 0 48px;border-top:1px solid var(--line);color:var(--mut);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:820px){.hero,.proto,.calc,.store{grid-template-columns:1fr}.stats,.grid,.comp,.kpis{grid-template-columns:1fr 1fr}.phone{height:580px}.store img{height:340px}}
+@media(max-width:520px){.shell{width:calc(100% - 28px)}.stats,.grid,.comp,.kpis{grid-template-columns:1fr}.hero{padding-top:34px}.phone{height:560px}.tab{flex:1 1 100%;text-align:left}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body><div class="shell">
+<header><div class="brand"><img src="assets/symmetry.png" alt="Symmetry app icon">Symmetry growth study</div><div class="label">Viral growth · Product case study</div></header>
+
+<section class="hero"><div>
+<div class="label">Outside-in · Sample data · No internal baseline assumed</div>
+<h1>One workout. <em>Two lifters.</em></h1>
+<p class="intro">A creator brings Maya to Symmetry. Maya invites Leo. Can one routine get them both training and give them a reason to pay for Pro?</p>
+<p class="byline">By <b style="color:var(--ink)">Aryan Vani</b> · 3-minute walkthrough · <a href="https://aryanvani.ai.studio">Portfolio</a></p>
+</div><figure class="herofig"><img src="assets/hero.jpg" alt="Symmetry training plan and workout tracker with strength badges">
+<figcaption>Official Spanish store artwork. The interface is in Spanish because Spain and Latin America are Symmetry's largest markets today; the growth question is how this experience travels into English-speaking markets.</figcaption></figure></section>
+
+<div class="stats">
+<div class="stat"><b>3.5M+</b><span>downloads reported by Symmetry, Oct 2026</span></div>
+<div class="stat"><b>50,000+</b><span>paying subscribers reported by Symmetry</span></div>
+<div class="stat"><b>EUR 39.99</b><span>annual Pro price in Spain, Oct 2026</span></div>
+</div>
+
+<section class="section" id="experiments">
+<div class="label">Interactive concepts · Sample data</div><h2>Three experiments, one journey</h2>
+<p class="intro" style="font-size:16px">Tap through each concept. Switching between control and proposed keeps your place in the flow.</p>
+<div class="tabs" role="tablist" aria-label="Experiments">
+<button class="tab" role="tab" data-exp="0" aria-selected="true">1 · Creator link lands</button>
+<button class="tab" role="tab" data-exp="1" aria-selected="false">2 · Maya invites Leo</button>
+<button class="tab" role="tab" data-exp="2" aria-selected="false">3 · Leo sees Pro</button>
+</div>
+<div class="proto">
+<div class="phone" aria-live="polite">
+<div class="screenbar"><span>9:41</span><span id="stepLabel">Screen 1 of 3</span></div>
+<div class="sbrand"><img src="assets/symmetry.png" alt="">Symmetry<span class="plan" id="planPill">Maya · Free</span></div>
+<h3 id="phoneTitle"></h3><div id="phoneBody"></div><div class="spacer"></div>
+<div class="actions" id="phoneActions"></div>
+<div class="navrow"><span>Home</span><span>Ranks</span><span style="color:var(--blue)">Train</span><span>Library</span><span>Profile</span></div>
+</div>
+<div>
+<div class="tabs" aria-label="Variant">
+<button class="chipbtn" id="btnControl" aria-pressed="false">A · Control</button>
+<button class="chipbtn" id="btnProposed" aria-pressed="true">B · Proposed</button>
+<button class="chipbtn" id="btnRestart">Restart experiment</button>
+</div>
+<div class="card"><div class="label" id="expLabel"></div><h3 id="expTitle"></h3><p id="expText"></p></div>
+<div class="metric"><div class="label" style="color:#c3cceb">Primary metric</div>
+<p style="margin:8px 0 0"><b id="expMetric"></b></p><p class="note" id="expGuard" style="color:#c3cceb"></p></div>
+<div class="card" style="margin-top:14px"><div class="label">Test design and decision rule</div><p id="expDesign"></p></div>
+</div></div></section>
+
+<section class="section">
+<div class="label">Commercial impact</div><h2>When would more referrals pay off?</h2>
+<p class="intro" style="font-size:16px">Start with the same number of eligible senders in each arm. Change the assumptions to see how more first workouts can still yield less revenue.</p>
+<div class="calc" style="margin-top:22px">
+<div class="card"><div class="label">Illustrative cohort</div>
+<div class="field" style="margin-top:14px"><label for="senders">Eligible senders per arm</label><input id="senders" type="number" min="0" value="10000"></div>
+<div class="field"><label for="newC">Control: new lifters per 100 senders</label><input id="newC" type="number" min="0" step="0.1" value="1.5"></div>
+<div class="field"><label for="newP">Proposed: new lifters per 100 senders</label><input id="newP" type="number" min="0" step="0.1" value="4"></div>
+<div class="field"><label for="payC">Control: paying at day 30 (%)</label><input id="payC" type="number" min="0" max="100" step="0.5" value="10"></div>
+<div class="field"><label for="payP">Proposed: paying at day 30 (%)</label><input id="payP" type="number" min="0" max="100" step="0.5" value="10"></div>
+<div class="field"><label for="mrr">Monthly recurring revenue per payer (EUR)</label><input id="mrr" type="number" min="0" step="0.01" value="3.33"></div>
+<button class="btn" id="calcReset">Reset assumptions</button></div>
+<div class="card"><div class="label">Cohort ARR at day 30 (run rate)</div>
+<p style="margin-top:16px">Control <b id="arrC"></b></p><div class="bar"><i id="barC"></i></div>
+<p>Proposed <b id="arrP"></b></p><div class="bar prop"><i id="barP"></i></div>
+<div class="kpis">
+<div class="kpi"><span class="label">Change in ARR</span><b id="dArr"></b></div>
+<div class="kpi"><span class="label">Extra new lifters</span><b id="dNew"></b></div>
+<div class="kpi"><span class="label">Break-even paying %</span><b id="breakeven"></b></div>
+</div>
+<p class="note" style="margin-top:14px">New lifters are unique referred accounts completing a first workout in 14 days. ARR here is a point-in-time run rate: new lifters × paying share at day 30 × monthly revenue per payer × 12. It excludes churn, costs, and overlap with organic acquisition. Inputs are hypothetical. Before investing, I would use a holdout to check total new lifters and compare retained contribution with build and maintenance costs.</p>
+</div></div></section>
+
+<section class="section">
+<div class="label">Research appendix</div>
+<h2>Evidence changed the bet: from sharing ranks to saving the handoff</h2>
+<p class="intro" style="font-size:16px">I started with a rank-sharing idea. The evidence shifted the bet. Symmetry already supports social sharing, Liftoff already competes on ranks, and Hevy already lets friends reuse a workout, so another share format is unlikely to be the constraint. The unproven step is the handoff: whether a creator's routine or a friend's invite survives installation and still tells the newcomer exactly what to do first. That is why the three experiments above test context recovery and first-workout activation, not more ways to post a badge.</p>
+<div class="store" style="margin-top:24px">
+<figure><img src="assets/store-friends.jpg" alt="Spanish Symmetry store artwork showing a comparison between friends"><figcaption>Store screen 01 · Friend comparison. Existing social identity, not a new proposed feature. Spanish store artwork.</figcaption></figure>
+<figure><img src="assets/store-rank.jpg" alt="Spanish Symmetry store artwork showing a bench press rank improvement"><figcaption>Store screen 02 · Rank-up moment. A natural trigger, but not necessarily a high-converting one. Spanish store artwork.</figcaption></figure>
+<div class="card"><h3>Screen-level observations</h3>
+<p><b style="color:var(--ink)">Store promise:</b> consistency, adaptive plans, social comparison, and game-like ranks.</p>
+<p style="margin-top:10px"><b style="color:var(--ink)">Unknown:</b> real onboarding sequence, share-link payload, attribution, and post-install recovery. Marketing images are not evidence of these flows, which is why week one is an audit, not a build.</p>
+<p style="margin-top:10px"><a href="https://symmetry.club/en/ranks">Rank rules</a> · <a href="https://www.airbridge.io/en/aso/symmetry-gym-workout-tracker">Store artwork source</a></p></div>
+</div></section>
+
+<section class="section">
+<div class="label">What lifters reported · 10 selected reviews</div><h2>Questions to investigate, not prevalence</h2>
+<p class="intro" style="font-size:16px">Paraphrased examples from iOS and Android reviews. This small sample suggests questions to investigate. It cannot establish frequency, and earlier issues may be resolved.</p>
+<div class="tabs" id="reviewFilters">
+<button class="chipbtn" data-filter="all" aria-pressed="true">All</button>
+<button class="chipbtn" data-filter="Guidance" aria-pressed="false">Guidance</button>
+<button class="chipbtn" data-filter="Reliability" aria-pressed="false">Reliability</button>
+<button class="chipbtn" data-filter="Autonomy" aria-pressed="false">Autonomy</button>
+</div>
+<div class="grid" id="reviewGrid"></div></section>
+
+<section class="section">
+<div class="label">Competitors and regional comparisons · 13 apps</div><h2>Each comparison is one product decision</h2>
+<p class="intro" style="font-size:16px">Regional examples illustrate ideas to test locally. They provide no evidence of a lift in Symmetry's markets. Logos are official app icons, shown for identification only.</p>
+<div class="comp" id="compGrid" style="margin-top:22px"></div></section>
+
+<section class="section">
+<div class="label">Launch sequence and evidence</div><h2>First 30 days</h2>
+<div class="grid">
+<div class="card"><div class="label">Week one</div><p>Trace a creator link and a friend invite on both platforms. Interview first-time lifters and switchers in English and with Spanish-speaking teammates. Review failed saves, time to first workout, and recordings with consent. If sessions fail to save, address that first.</p></div>
+<div class="card"><div class="label">Week two</div><p>Verify attribution in both arms with an A/A test. Use baseline variance, eligible traffic, and delivery cost to set the minimum worthwhile lift. Pre-register sample size, fixed analysis window, two-sided 5% significance, 80% power, and guardrail tolerances.</p></div>
+<div class="card"><div class="label">Weeks three and four</div><p>Run creator and invite tests in separate cohorts where traffic permits. Test Pro messaging with existing eligible free users outside those cohorts. Keep assignment stable, log exposure, review bugs daily, and wait for each cohort to mature before calling a winner.</p></div>
+</div>
+<div class="metric"><p style="margin:0">Expand only when the confidence interval supports a positive effect, the estimate clears the economic hurdle, and guardrails pass. Stop for credible harm. Otherwise report an inconclusive test.</p></div>
+</section>
+
+<footer><span><img src="assets/symmetry.png" alt="" width="22" height="22" style="border-radius:6px;vertical-align:middle"> A Symmetry growth study by Aryan Vani · Outside-in, sample data</span>
+<span><a href="https://symmetry.club/en/careers/product-manager">Role brief</a> · <a href="https://symmetry.club/en/press">Symmetry press</a> · <a href="https://aryanvani.ai.studio">Portfolio</a></span></footer>
+</div>
+<script>
+const EXPS=[
+{label:"Experiment 1 · Creator acquisition",title:"The routine survives installation",
+text:"A creator video brings Maya in. In control, she lands in generic onboarding and must reconstruct the routine. In proposed, the creator link carries the exact routine, so her first session is already chosen and editable.",
+metric:"Creator-referred users completing a first workout within 14 days, per 100 link opens.",
+guard:"Guardrails: time to first log, plan acceptance by experience level, D7 training retention.",
+design:"Randomize at link open, stratify by creator and platform. Ship only if first-workout completion lifts without hurting D7 retention.",
+person:"Maya · Free",
+screens:[
+{t:"From a creator you follow",b:'<div class="panel"><div class="label">Creator routine</div><p class="big">Upper body, 45 min</p><p>Bench, row, overhead press. Weights adapt to you.</p></div><p class="note" data-variant></p>',a:["Install Symmetry","Preview routine"]},
+{t:"Your first session is ready",b:'<div class="panel"><div class="label">Recovered after install</div><p class="big">0 of 1 workouts</p><div class="progress"><i style="width:4%"></i></div><p>Same routine from the video. Edit anything before you start.</p></div>',a:["Start workout","Edit routine"]},
+{t:"Workout complete",b:'<div class="panel"><div class="label">Rank up · Bench press</div><p class="big" style="color:var(--gold)">Gold III</p><p>Silver I to Gold III · example data</p></div><p class="note">Maya trained. Now can she bring Leo?</p>',a:["Continue to Experiment 2","Restart"]}]},
+{label:"Experiment 2 · Friend invite",title:"A shared goal, not a shared badge",
+text:"After her milestone, Maya invites Leo to train twice this week. In control, Leo gets a generic invite. In proposed, he sees the commitment before installing, and the challenge is recovered after install. Each trains at their own level, no strength comparison required.",
+metric:"New users completing a first workout per 100 eligible senders, 14-day window.",
+guard:"Guardrails: sender D7 retention, recipient D7 and D30 retention, privacy complaints, invite spam reports.",
+design:"Randomize eligible senders at first milestone, intention-to-treat. Expand only if the interval clears the economic hurdle in the calculator above.",
+person:"Leo · Free",
+screens:[
+{t:"Train together this week",b:'<div class="panel"><p class="big">Two workouts. One week.</p><div class="days"><span>M</span><span class="on">T</span><span>W</span><span>T</span><span class="on">F</span><span>S</span><span>S</span></div><p>Invite a friend. Each of you trains at your own level.</p></div><p class="note" data-variant></p>',a:["Challenge a friend","Not now"]},
+{t:"Leo opens the invite",b:'<div class="panel"><div class="label">From Maya</div><p class="big">Let us train twice this week.</p><p>No strength comparison required. Any routine, at your own level.</p></div><p class="note">Leo understands the commitment before installing.</p>',a:["Join challenge","Preview workout"]},
+{t:"Your first session",b:'<div class="panel"><div class="label">Challenge recovered · example</div><p class="big">0 of 2 workouts</p><div class="progress"><i style="width:4%"></i></div><p>Pick your usual workout or an editable starter session.</p></div>',a:["Simulate completed workout","Reset demo"]}]},
+{label:"Experiment 3 · Monetisation",title:"Pro appears after value, not before",
+text:"Leo has trained with Maya. In control, he meets a generic paywall. In proposed, Pro is framed around the shared goal he already cares about: adaptive progression for both lifters and rank history that keeps the challenge alive.",
+metric:"Paying subscribers at day 30 per 100 activated referred users.",
+guard:"Guardrails: free workout completion, D30 retention, refund rate, paywall dismissal complaints.",
+design:"Test with existing eligible free users outside the creator and invite cohorts, so monetisation does not contaminate the growth read.",
+person:"Leo · Free",
+screens:[
+{t:"Keep the streak going",b:'<div class="panel"><div class="label">Week 1 complete</div><p class="big">2 of 2 workouts</p><div class="progress"><i style="width:100%"></i></div><p>Maya and Leo both trained. Week 2 unlocks adaptive progression with Pro.</p></div><p class="note" data-variant></p>',a:["View Pro","Continue free"]},
+{t:"Pro, framed on the goal",b:'<div class="panel"><div class="label">Symmetry Pro</div><p class="big">EUR 39.99 / year</p><p>Adaptive plans, rank history, and progression for every lift. Spain annual price, example.</p></div>',a:["Simulate upgrade","Continue free"]},
+{t:"Decision recorded",b:'<div class="panel"><p class="big" id="decisionText">Leo stayed free.</p><p id="decisionNote">Free training continues. The experiment measures whether framing changes day-30 paying, without blocking workouts.</p></div>',a:["Restart experiment","Back to Experiment 1"]}]}
+];
+let exp=0,screen=0,variant="proposed",upgraded=false;
+const $=id=>document.getElementById(id);
+function variantNote(){
+ if(variant==="control")return "Control: generic flow, context is lost at this step.";
+ return "Proposed: context is carried through, so the next action is obvious.";
+}
+function render(){
+ const e=EXPS[exp],s=e.screens[screen];
+ document.querySelectorAll(".tab").forEach((t,i)=>t.setAttribute("aria-selected",i===exp?"true":"false"));
+ $("btnControl").setAttribute("aria-pressed",variant==="control");
+ $("btnProposed").setAttribute("aria-pressed",variant==="proposed");
+ $("stepLabel").textContent="Screen "+(screen+1)+" of "+e.screens.length;
+ const pill=$("planPill");
+ if(exp===2&&upgraded){pill.textContent="Leo · Pro";pill.classList.add("pro");}
+ else{pill.textContent=e.person;pill.classList.remove("pro");}
+ $("phoneTitle").textContent=s.t;
+ $("phoneBody").innerHTML=s.b;
+ document.querySelectorAll("[data-variant]").forEach(n=>n.textContent=variantNote());
+ if(exp===2&&screen===2&&upgraded){
+   $("decisionText").textContent="Leo upgraded to Pro.";
+   $("decisionNote").textContent="Simulated upgrade. In the real test, this only counts if Leo is still paying at day 30.";
+ }
+ $("expLabel").textContent=e.label;$("expTitle").textContent=e.title;$("expText").textContent=e.text;
+ $("expMetric").textContent=e.metric;$("expGuard").textContent=e.guard;$("expDesign").textContent=e.design;
+ const acts=$("phoneActions");acts.innerHTML="";
+ s.a.forEach((label,i)=>{
+   const b=document.createElement("button");b.className="btn"+(i===0?" primary":"");b.textContent=label;
+   b.onclick=()=>advance(label);acts.appendChild(b);
+ });
+ if(screen>0){const back=document.createElement("button");back.className="btn ghost";back.textContent="Back";back.onclick=()=>{screen--;render();};acts.appendChild(back);}
+}
+function advance(label){
+ if(label==="Simulate upgrade"){upgraded=true;screen=2;render();return;}
+ if(label==="Continue free"&&exp===2){upgraded=false;screen=2;render();return;}
+ if(label==="Continue to Experiment 2"){exp=1;screen=0;render();return;}
+ if(label==="Back to Experiment 1"){exp=0;screen=0;upgraded=false;render();return;}
+ if(label==="Restart"||label==="Restart experiment"||label==="Reset demo"){screen=0;upgraded=false;render();return;}
+ if(screen<EXPS[exp].screens.length-1){screen++;render();}
+}
+document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{exp=+t.dataset.exp;screen=0;if(exp!==2)upgraded=false;render();});
+$("btnControl").onclick=()=>{variant="control";render();};
+$("btnProposed").onclick=()=>{variant="proposed";render();};
+$("btnRestart").onclick=()=>{screen=0;upgraded=false;render();};
+render();
+
+const REVIEWS=[
+["Android · Dec 6","Guidance","Finding the routine from TikTok","User found the app through TikTok and changed their routine, but initially found it hard to understand.","First-session completion and time to first log, segmented by acquisition creative."],
+["iOS · Oct 2","Guidance","Recommending the app to friends","User reports improved consistency and recommending the app to two friends, despite initial navigation difficulty.","Follow invite links through the first session and watch where new users hesitate."],
+["iOS · Jun 30","Reliability","Free tracking and ranks","User likes muscle ranks and free access, reports missing exercise demonstration and random logouts.","Check login failure and missing media rates by version."],
+["Android · Dec 3","Autonomy","Experienced lifter mismatch","Reviewer feels advanced training is treated like beginner training.","Compare plan acceptance, manual logging, and D7 training by experience."],
+["Android · Dec 11","Reliability","Logging control","Reviewer dislikes required set completion. The developer explains the bulk save flow on Dec 14.","Test discoverability of the existing bulk-save action before adding another control."],
+["iOS · Dec 1","Reliability","Rest timer bug","Timer reset reported. The developer acknowledged the issue and provided a settings path.","Check release status and timer or session abandonment in affected versions."],
+["iOS · Nov 10","Guidance","Counterexample","Reviewer describes easy use and no problems over five months.","Avoid treating complexity as universal. Segment by tenure and experience."],
+["iOS · Nov 23","Autonomy","Simple logging","Reviewer values lift and progress tracking without excessive transactions.","Check whether free users still finish workouts after a paywall change."],
+["iOS · May 5","Autonomy","Competitive comparison","Reviewer prefers Liftoff for equipment and goal control.","Older review. Reproduce current plan options before proposing a change."],
+["iOS · Oct 8","Autonomy","Nutrition request","Reviewer asks for a meal-plan generator.","Measure how often nutrition comes up in interviews before expanding scope."]];
+function renderReviews(f){
+ $("reviewGrid").innerHTML=REVIEWS.filter(r=>f==="all"||r[1]===f).map(r=>
+ `<article class="card"><div class="label">${r[0]} · ${r[1]}</div><h3>${r[2]}</h3><p>${r[3]}</p><p class="take"><b style="color:var(--ink)">How I would check:</b> ${r[4]}</p></article>`).join("");
+ document.querySelectorAll("#reviewFilters .chipbtn").forEach(b=>b.setAttribute("aria-pressed",b.dataset.filter===f));
+}
+document.querySelectorAll("#reviewFilters .chipbtn").forEach(b=>b.onclick=()=>renderReviews(b.dataset.filter));
+renderReviews("all");
+
+const COMP=[
+["Symmetry","symmetry","Core","Guided plan + rank identity","Exercise ranks, friend comparisons, profile and workout sharing, annual recap.","Measure how often an existing share leads a newcomer to train.","https://symmetry.club/en/ranks"],
+["Liftoff","liftoff","Direct · ranked","Gamified strength identity","Ranks, leaderboards, quests, workout generation, and social competition.","Test whether friends act on a shared goal. Rivals already offer ranks.","https://info.liftoffrank.com/"],
+["Hevy","hevy","Direct · logging/social","Efficient log + reusable routines","Friends' logs, copy workouts, external shares, private profiles.","Shared objects can be useful before installation. Test a challenge with a clear next action.","https://www.hevyapp.com/features/social-features/"],
+["Fitbod","fitbod","Direct · guidance","Adaptive training decisions","Recommendations from history, goals, recovery, and equipment, plus exercise preferences.","Make the first recommended session credible for experienced lifters.","https://help.fitbod.me/hc/en-us/articles/360004429814-How-Fitbod-Creates-Your-Workout"],
+["StrengthLog","strengthlog","Direct · serious lifters","Training utility and depth","Programs, strength levels, watch logging, friend comparison, and challenges.","Preserve fast logging and autonomy. Avoid a forced beginner journey.","https://apps.apple.com/in/app/strengthlog-workout-tracker/id1434229662"],
+["Strong","strong","Direct · logbook","Record keeping","Workout tracking with history that Symmetry lists as importable.","Migration should preserve history and shorten time to first logged session.","https://symmetry.club/en/comparisons/symmetry-vs-strong"],
+["BurnFit","burnfit","Regional · South Korea","Habit via low-friction recording","Quick set entry, previous workout reuse, meal logs.","Measure time to complete a set and a workout, especially on mid-range Android.","https://play.google.com/store/apps/details?id=com.bunnit.haja.android"],
+["LIBRARY","library","Regional · Japan","Social training journal","Simple logging, peer records, external SNS sharing.","Keep social prompts outside the logging flow. Verify the older listing is still active.","https://play.google.com/store/apps/details?hl=en&id=fit.library.library"],
+["URBROS","urbros","Regional · Japan","Small gym groups","Team codes, weekly workout targets, and group feed.","Test with pairs before trying larger gym groups.","https://apps.apple.com/ie/app/urbros-workout-gym-social/id6774612002"],
+["Keep","keep","Regional · China","Community fitness ecosystem","Training content, social community, virtual events, and physical medals reported historically.","Achievement can become identity outside the app. Do not assume China economics transfer.","https://ir.keep.com/en/about_profile.php"],
+["FITTR","fittr","Regional · India","Guidance and accountability","Coaching, workout plans, nutrition, and health tracking.","Test whether a friend's check-in helps a new lifter stick with a plan.","https://play.google.com/store/apps/details?gl=IN&hl=en&id=com.squats.fittr"],
+["Strava","strava","Analog · endurance","Activity as social object","Activity invites and group challenges.","Give the recipient a specific session to join.","https://support.strava.com/en-us/articles/15401736-how-do-group-challenges-work-on-strava"],
+["Duolingo","duolingo","Analog · learning","Shared habit","Friend quests and shared streaks.","Cooperative goals can be approachable across ability levels. Measure retention independently.","https://blog.duolingo.com/friends-social-features/"]];
+$("compGrid").innerHTML=COMP.map(c=>
+`<article class="card"><div class="comphead"><img src="assets/${c[1]}.png" alt="${c[0]} app icon"><div><h3 style="margin:0">${c[0]}</h3><small>${c[2]}</small></div></div><h3>${c[3]}</h3><p>${c[4]}</p><p class="take"><span class="label" style="color:var(--blue)">Takeaway for Symmetry</span><br>${c[5]}</p><p style="margin-top:10px"><a href="${c[6]}">Source</a></p></article>`).join("");
+
+const fmt=n=>"EUR "+Math.round(n).toLocaleString("en-US");
+function calc(){
+ const senders=Math.max(0,+$("senders").value||0),mrr=Math.max(0,+$("mrr").value||0);
+ const newC=senders*(+$("newC").value||0)/100,newP=senders*(+$("newP").value||0)/100;
+ const arrC=newC*(+$("payC").value||0)/100*mrr*12,arrP=newP*(+$("payP").value||0)/100*mrr*12;
+ const max=Math.max(arrC,arrP,1);
+ $("arrC").textContent=fmt(arrC);$("arrP").textContent=fmt(arrP);
+ $("barC").style.width=(arrC/max*100)+"%";$("barP").style.width=(arrP/max*100)+"%";
+ $("dArr").textContent=(arrP-arrC>=0?"+":"-")+fmt(Math.abs(arrP-arrC));
+ $("dNew").textContent=(newP-newC>=0?"+":"")+Math.round(newP-newC).toLocaleString("en-US");
+ $("breakeven").textContent=(newP>0&&mrr>0)?(arrC/(newP*mrr*12)*100).toFixed(2)+"%":"N/A";
+}
+["senders","newC","newP","payC","payP","mrr"].forEach(id=>$(id).addEventListener("input",calc));
+$("calcReset").onclick=()=>{$("senders").value=10000;$("newC").value=1.5;$("newP").value=4;$("payC").value=10;$("payP").value=10;$("mrr").value=3.33;calc();};
+calc();
+</script></body></html>
