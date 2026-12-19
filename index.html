@@ -278,7 +278,7 @@ footer img{width:24px;height:24px;object-fit:cover;border-radius:7px;vertical-al
 
 <section class="section">
 <div class="label">Commercial impact</div><h2>When would group invites pay off?</h2>
-<p class="intro" style="font-size:16px">Tap Base, Expected, or Reach to see users and revenue impact. The sliders below are only for fine-tuning. “Today” stays fixed so the group challenge impact is easy to compare.</p>
+<p class="intro" style="font-size:16px">Tap Base, Expected, or Reach to see users and revenue impact. The sliders below are only for fine-tuning. “Today: invite 1 friend” stays fixed, so you can compare it with the group challenge.</p>
 <div class="calcwrap">
 <div class="card"><div class="label">Choose a version</div>
 <div class="presets" role="group" aria-label="Calculator versions: Base, Expected, or Reach">
@@ -295,11 +295,11 @@ footer img{width:24px;height:24px;object-fit:cover;border-radius:7px;vertical-al
 </div>
 <div class="card impact">
 <div><h3>New lifters in 14 days</h3>
-<div class="bar-row"><span>Today</span><div class="bar"><i id="newBarC" style="width:37.6%"></i></div><b id="newCOut">150</b></div>
-<div class="bar-row"><span>Group</span><div class="bar prop"><i id="newBarP" style="width:100%"></i></div><b id="newPCount">399</b></div></div>
+<div class="bar-row"><span>Today: invite 1 friend</span><div class="bar"><i id="newBarC" style="width:37.6%"></i></div><b id="newCOut">150</b></div>
+<div class="bar-row"><span class="groupLabel">Group challenge: invite 3 friends</span><div class="bar prop"><i id="newBarP" style="width:100%"></i></div><b id="newPCount">399</b></div></div>
 <div><h3>Yearly money run rate</h3>
-<div class="bar-row"><span>Today</span><div class="bar"><i id="barC" style="width:37.6%"></i></div><b id="arrC">EUR 599</b></div>
-<div class="bar-row"><span>Group</span><div class="bar prop"><i id="barP" style="width:100%"></i></div><b id="arrP">EUR 1,594</b></div></div>
+<div class="bar-row"><span>Today: invite 1 friend</span><div class="bar"><i id="barC" style="width:37.6%"></i></div><b id="arrC">EUR 599</b></div>
+<div class="bar-row"><span class="groupLabel">Group challenge: invite 3 friends</span><div class="bar prop"><i id="barP" style="width:100%"></i></div><b id="arrP">EUR 1,594</b></div></div>
 <div class="delta">
 <div><span>Extra lifters</span><b id="dNew">+249</b></div>
 <div><span>Extra yearly money</span><b id="dArr">+EUR 995</b></div>
@@ -529,7 +529,7 @@ function calc(){
  const friends=+$("invP").value,conversion=+$("newP").value,paying=+$("payP").value,price=+$("mrr").value;
  const invitedGroup=senders*friends,newGroup=invitedGroup*conversion/100;
  const moneyToday=newToday*0.10*price*12,moneyGroup=newGroup*paying/100*price*12;
- $("invPOut").textContent=friends+(friends===1?" friend":" friends");
+ $("invPOut").textContent=friends+(friends===1?" friend":" friends");document.querySelectorAll(".groupLabel").forEach(el=>el.textContent="Group challenge: invite "+friends+(friends===1?" friend":" friends"));
  $("newPOut").textContent=conversion.toFixed(2);
  $("payPOut").textContent=paying+"%";
  $("mrrOut").textContent="EUR "+price.toFixed(2);
