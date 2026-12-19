@@ -61,6 +61,9 @@ figcaption{font-size:12px;color:var(--mut);margin-top:8px}
 .comphead{display:flex;gap:12px;align-items:center;margin-bottom:12px}.comphead small{color:var(--mut);display:block}
 .take{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
 footer{padding:34px 0 48px;border-top:1px solid var(--line);color:var(--mut);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.loopmap{display:grid;grid-template-columns:1fr auto 1fr auto 1fr auto 1.15fr;gap:10px;align-items:stretch;margin:22px 0 8px}.loopcard{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:17px}.loopcard.final{background:#20294d;border-color:#46579b}.loopcard h3{font-size:18px;margin:6px 0 8px}.loopcard p{color:var(--mut);font-size:14px;margin:0}.loopcard dl{margin:13px 0 0;font-size:13px}.loopcard dt{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:10px;margin-top:9px}.loopcard dd{margin:2px 0 0;color:var(--mut)}.looparrow{display:flex;align-items:center;justify-content:center;color:var(--blue);font-size:24px;font-weight:800}.loopreturn{border:1px dashed #46579b;border-radius:14px;padding:12px 16px;color:var(--mut);margin:10px 0 18px;text-align:center}.loopreturn b{color:var(--ink)}
+@media(max-width:1080px) and (min-width:901px){.loopscene{gap:6px;padding:10px 6px}.av{width:36px;height:36px;font-size:15px}.avrow{gap:5px}.sceneicon svg{width:24px;height:24px}.probadge{padding:4px 9px;font-size:12px}.miniphone{width:54px}}
+@media(max-width:900px){.loopmap{grid-template-columns:1fr}.looparrow{transform:rotate(90deg);min-height:28px}}
 @media(max-width:820px){.hero,.proto,.calc,.store{grid-template-columns:1fr}.stats,.grid,.comp,.kpis{grid-template-columns:1fr 1fr}.phone{height:620px}.store img{height:340px}}
 @media(max-width:520px){.shell{width:calc(100% - 28px)}.stats,.grid,.comp,.kpis{grid-template-columns:1fr}.hero{padding-top:34px}.phone{height:600px;padding:14px}.phone h3{font-size:23px}.big{font-size:24px}.tab{flex:1 1 100%;text-align:left}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -82,12 +85,29 @@ footer{padding:34px 0 48px;border-top:1px solid var(--line);color:var(--mut);dis
 </div>
 
 <section class="section" id="experiments">
-<div class="label">Interactive concepts · Sample data</div><h2>Three experiments, one journey</h2>
-<p class="intro" style="font-size:16px">Tap through each concept. Switching between control and proposed keeps your place in the flow.</p>
+<div class="label">Interactive concepts · Sample data</div><h2>One loop, three moves</h2>
+<div class="loopmap" aria-label="Viral loop: creator link activates Maya, Maya challenges friends, Leo sees Pro and sends the next group">
+<article class="loopcard"><div class="loopstep">1 · Acquire</div>
+<div class="loopscene"><span class="sceneicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 14a5 5 0 0 0 7.1 0l2.8-2.8a5 5 0 0 0-7-7.1L11.5 5.5"/><path d="M14 10a5 5 0 0 0-7.1 0L4.1 12.8a5 5 0 0 0 7 7.1l1.4-1.4"/></svg></span><div class="miniphone" aria-hidden="true"><i class="on"></i><i></i><i></i><i style="width:55%"></i><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg></span></div><span class="av maya">M<small>Maya</small></span></div>
+<h3>Creator link <span>→</span> Maya's first workout</h3>
+<div class="mchip">Metric · <b>first workouts / 100 link visitors</b></div></article>
+<div class="looparrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 5l7 7-7 7"/></svg></div>
+<article class="loopcard"><div class="loopstep">2 · Multiply</div>
+<div class="loopscene"><span class="av maya">M<small>Maya</small></span><span class="sceneicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4Z"/></svg></span><div class="avstack"><div class="avrow"><span class="av leo">L<small>Leo</small></span><span class="av priya">P<small>Priya</small></span><span class="av sam">S<small>Sam</small></span></div></div></div>
+<h3>Maya challenges friends <span>→</span> they join + train</h3>
+<div class="mchip">Metric · <b>referred first workouts / 100 senders</b></div></article>
+<div class="looparrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 5l7 7-7 7"/></svg></div>
+<article class="loopcard"><div class="loopstep">3 · Monetise + repeat</div>
+<div class="loopscene"><span class="av leo">L<small>Leo</small></span><span class="probadge">PRO</span><span class="sceneicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4Z"/></svg></span><div class="avrow"><span class="av new">?</span><span class="av new">?</span></div></div>
+<h3>Leo sees Pro <span>→</span> sends the next group</h3>
+<div class="mchip">Metric · <b>day-30 paying + new senders</b></div></article>
+</div>
+<div class="loopreturn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg><span><b>Loop repeats:</b> every new lifter can start the next group</span></div>
+<div class="goalbar"><span class="glabel">Final goal</span><span class="gchip">More lifters</span><span class="gchip">Retention</span><span class="gchip">Pro ARR</span><span class="gchip guard">Guardrail: no spam</span></div>
 <div class="tabs" role="tablist" aria-label="Experiments">
-<button class="tab" role="tab" data-exp="0" aria-selected="true">1 · Creator link lands</button>
-<button class="tab" role="tab" data-exp="1" aria-selected="false">2 · Maya challenges her group</button>
-<button class="tab" role="tab" data-exp="2" aria-selected="false">3 · The group sees Pro</button>
+<button class="tab" role="tab" data-exp="0" aria-selected="true">1 · Acquire Maya</button>
+<button class="tab" role="tab" data-exp="1" aria-selected="false">2 · Maya challenges multiple friends</button>
+<button class="tab" role="tab" data-exp="2" aria-selected="false">3 · Leo pays or sends next</button>
 </div>
 <div class="proto">
 <div class="phone" aria-live="polite">
