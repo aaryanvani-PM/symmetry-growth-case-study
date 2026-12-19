@@ -278,13 +278,13 @@ footer img{width:24px;height:24px;object-fit:cover;border-radius:7px;vertical-al
 
 <section class="section">
 <div class="label">Commercial impact</div><h2>When would group invites pay off?</h2>
-<p class="intro" style="font-size:16px">Tap Base, Expected, or Reach to see users and revenue impact. The sliders below are only for fine-tuning. “Today: invite 1 friend” stays fixed, so you can compare it with the group challenge.</p>
+<p class="intro" style="font-size:16px">These are illustrative scenarios, not forecasts. I do not have Symmetry funnel data, so Base, Expected, and Reach show what would need to be true for group invites to pay off. “Today: invite 1 friend” stays fixed for comparison, and the sliders let you replace my assumptions with real rates.</p>
 <div class="calcwrap">
 <div class="card"><div class="label">Choose a version</div>
 <div class="presets" role="group" aria-label="Calculator versions: Base, Expected, or Reach">
-<button class="preset" type="button" data-preset="base" aria-pressed="false">Base<small>Cautious, small lift</small><span class="pstat"><b data-pusers="base">200</b> lifters</span><span class="pstat"><b data-prevenue="base">EUR 559</b> / year</span><span class="pdelta" data-pdelta="base">+50 lifters, -EUR 40 vs today</span></button>
-<button class="preset on" type="button" data-preset="expected" aria-pressed="true">Expected<small>Most likely</small><span class="pstat"><b data-pusers="expected">399</b> lifters</span><span class="pstat"><b data-prevenue="expected">EUR 1,594</b> / year</span><span class="pdelta" data-pdelta="expected">+249 lifters, +EUR 995 vs today</span></button>
-<button class="preset" type="button" data-preset="reach" aria-pressed="false">Reach<small>Upside, strong lift</small><span class="pstat"><b data-pusers="reach">720</b> lifters</span><span class="pstat"><b data-prevenue="reach">EUR 4,316</b> / year</span><span class="pdelta" data-pdelta="reach">+570 lifters, +EUR 3,716 vs today</span></button>
+<button class="preset" type="button" data-preset="base" aria-pressed="false">Base<small>Cautious: more lifters, less money</small><span class="pstat"><b data-pusers="base">200</b> lifters</span><span class="pstat"><b data-prevenue="base">EUR 559</b> / year</span><span class="pdelta" data-pdelta="base">+50 lifters, -EUR 40 vs today</span></button>
+<button class="preset on" type="button" data-preset="expected" aria-pressed="true">Expected<small>Middle scenario</small><span class="pstat"><b data-pusers="expected">399</b> lifters</span><span class="pstat"><b data-prevenue="expected">EUR 1,594</b> / year</span><span class="pdelta" data-pdelta="expected">+249 lifters, +EUR 995 vs today</span></button>
+<button class="preset" type="button" data-preset="reach" aria-pressed="false">Reach<small>Upside scenario</small><span class="pstat"><b data-pusers="reach">720</b> lifters</span><span class="pstat"><b data-prevenue="reach">EUR 4,316</b> / year</span><span class="pdelta" data-pdelta="reach">+570 lifters, +EUR 3,716 vs today</span></button>
 </div>
 <div class="label" style="margin:2px 0 14px;padding-top:14px;border-top:1px solid var(--line)">Fine-tune (optional)</div>
 <div class="slider"><div class="sliderhead"><label for="invP">Friends invited each</label><output id="invPOut">3 friends</output></div><input id="invP" type="range" min="1" max="6" step="1" value="3"><div class="sliderends"><span>1</span><span>6</span></div></div>
@@ -305,7 +305,7 @@ footer img{width:24px;height:24px;object-fit:cover;border-radius:7px;vertical-al
 <div><span>Extra yearly money</span><b id="dArr">+EUR 995</b></div>
 <div><span>Break-even paying</span><b id="breakeven">3.76%</b></div>
 </div>
-<div class="calcfoot"><b>How to read this:</b><div class="flowline" style="margin:10px 0"><span class="pill">10,000 people invite friends</span><span class="arr">→</span><span class="pill">Some friends do workout one</span><span class="arr">→</span><span class="pill good">New lifters</span><span class="arr">→</span><span class="pill good">Some pay for Pro</span></div>More friends invited means more first workouts. Some of those new lifters later pay, and that is the extra yearly money above. Example only: it does not count people who leave, block invites, mute notifications, or would have joined anyway.<br><b>Extra invites sent: <span id="dInv">+20,000</span></b> more messages than today, so the test must also prove it is not spammy.</div>
+<div class="calcfoot"><b>How to read this:</b><div class="flowline" style="margin:10px 0"><span class="pill">10,000 people invite friends</span><span class="arr">→</span><span class="pill">Some friends do workout one</span><span class="arr">→</span><span class="pill good">New lifters</span><span class="arr">→</span><span class="pill good">Some pay for Pro</span></div>More friends invited means more first workouts. Some of those new lifters later pay, and that is the extra yearly money above. Example only: it does not count people who leave, block invites, mute notifications, or would have joined anyway. Replace these inputs with Symmetry's real invite rate, install-to-first-workout rate, and day-30 paying rate to turn this into an estimate.<br><b>Extra invites sent: <span id="dInv">+20,000</span></b> more messages than today, so the test must also prove it is not spammy.</div>
 </div></div></section>
 
 <section class="section">
