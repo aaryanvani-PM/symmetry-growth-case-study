@@ -27,24 +27,24 @@ figcaption{font-size:12px;color:var(--mut);margin-top:8px}
 .tab,.chipbtn{background:var(--surface2);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:9px 15px;font-weight:650}
 .tab[aria-selected="true"],.chipbtn[aria-pressed="true"]{background:#2a3468;border-color:#8096ff}
 .proto{display:grid;grid-template-columns:360px 1fr;gap:34px;align-items:start}
-.phone{width:min(350px,100%);height:640px;margin:auto;background:#07080a;border:1px solid #454b5c;border-radius:36px;padding:16px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 18px 50px #0008}
+.phone{width:min(350px,100%);height:560px;margin:auto;background:#07080a;border:1px solid #454b5c;border-radius:36px;padding:16px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 18px 50px #0008}
 .screenbar{display:flex;justify-content:space-between;color:var(--mut);font-size:12px}
 .sbrand{display:flex;align-items:center;gap:9px;font-weight:750;margin:12px 0 8px;flex:none;line-height:1}.sbrand img{width:28px;height:28px;flex:0 0 28px;object-fit:cover;border-radius:8px;display:block}
 .plan{margin-left:auto;font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--mut)}
 .plan.pro{color:#111;background:var(--gold);border-color:var(--gold);font-weight:800}
-.phone h3{font-size:25px;line-height:1.12;letter-spacing:-.035em;margin:4px 0 2px}
-.phonescroll{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding-right:2px;scrollbar-width:thin}
-.goal{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);font-weight:800;margin-top:6px}
+.phone h3{font-size:25px;line-height:1.16;letter-spacing:-.035em;margin:4px 0 4px;padding-bottom:2px}
+.phonescroll{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:0 4px 16px 0;scrollbar-width:thin;scroll-padding-bottom:16px}
+.goal{font-size:11px;line-height:1.4;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);font-weight:800;margin-top:6px}
 .journey{height:5px;background:#262b38;border-radius:99px;overflow:hidden;flex:none;margin:2px 0 4px}.journey i{display:block;height:100%;background:var(--accent);transition:width .25s}
 .panel{background:var(--surface2);border:1px solid var(--line);border-radius:16px;padding:14px;margin:10px 0}
-.panel p{color:var(--mut);margin:6px 0 0}.big{font-size:26px;line-height:1.15;font-weight:800;letter-spacing:-.03em}
+.panel p{color:var(--mut);margin:6px 0 0;line-height:1.45;overflow-wrap:anywhere}.big{font-size:26px;line-height:1.15;font-weight:800;letter-spacing:-.03em}
 .progress{height:8px;background:#303644;border-radius:99px;overflow:hidden;margin:10px 0}.progress i{display:block;height:100%;background:var(--accent)}
 .days{display:flex;gap:6px;margin:12px 0}.days span{flex:1;text-align:center;background:#262b38;border-radius:8px;padding:7px 0;font-size:12px}.days span.on{background:var(--accent);font-weight:800}
-.actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px;flex:none}.actions .primary{grid-column:1/-1}.actions .only{grid-column:1/-1}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px;flex:none}.actions .primary{grid-column:1/-1}.actions .only{grid-column:1/-1}
 .btn{border:1px solid var(--line);border-radius:13px;padding:11px 10px;background:var(--surface2);color:var(--ink);font-weight:750;font-size:14px;line-height:1.2}
 .btn.primary{background:#eef1ff;color:#111;border-color:#eef1ff}.btn.ghost{background:transparent;color:var(--mut)}
-.navrow{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:10px;margin-top:10px;color:var(--mut);font-size:12px;flex:none}
-.note{font-size:13px;color:var(--mut)}
+.navrow{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:8px;margin-top:8px;color:var(--mut);font-size:12px;flex:none}
+.note{font-size:13px;line-height:1.5;color:var(--mut);margin:10px 0 2px}
 .chips{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}.chip{border:1px solid var(--line);border-radius:999px;padding:7px 11px;font-size:13px;background:#262b38}.chip.on{background:var(--accent);font-weight:800}.member{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid var(--line)}.member:last-child{border-bottom:0}.member span{color:var(--mut)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .metric{background:#20294d;border:1px solid #46579b;border-radius:16px;padding:20px;margin-top:14px}
@@ -95,8 +95,8 @@ footer{padding:34px 0 48px;border-top:1px solid var(--line);color:var(--mut);dis
 footer img{width:24px;height:24px;object-fit:cover;border-radius:7px;vertical-align:-6px;margin-right:7px}
 @media(max-width:1080px){.loopmap{grid-template-columns:1fr;gap:8px}.looparrow{height:26px}.looparrow svg{transform:rotate(90deg)}.loopscene{height:96px}}
 @media(max-width:520px){.loopcard{padding:17px}.loopscene{gap:8px;padding:10px 6px}.av{width:40px;height:40px;flex-basis:40px;font-size:15px}.avrow{gap:6px}.sceneicon{width:30px;flex-basis:30px}.sceneicon svg{width:22px;height:22px}.goalbar{gap:7px}.brand img{width:36px;height:36px;flex-basis:36px}}
-@media(max-width:820px){.hero,.proto,.calc,.store{grid-template-columns:1fr}.herofig{justify-self:start}.stats,.grid,.comp,.kpis{grid-template-columns:1fr 1fr}.phone{height:620px}.store img{height:340px}}
-@media(max-width:520px){.shell{width:calc(100% - 28px)}.stats,.grid,.comp,.kpis{grid-template-columns:1fr}.hero{padding-top:34px}.phone{height:600px;padding:14px}.phone h3{font-size:23px}.big{font-size:24px}.tab{flex:1 1 100%;text-align:left}}
+@media(max-width:820px){.hero,.proto,.calc,.store{grid-template-columns:1fr}.herofig{justify-self:start}.stats,.grid,.comp,.kpis{grid-template-columns:1fr 1fr}.phone{height:550px}.store img{height:340px}}
+@media(max-width:520px){.shell{width:calc(100% - 28px)}.stats,.grid,.comp,.kpis{grid-template-columns:1fr}.hero{padding-top:34px}.phone{height:540px;padding:14px}.phone h3{font-size:23px}.big{font-size:24px}.tab{flex:1 1 100%;text-align:left}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body><div class="shell">
 <header><div class="brand"><img src="data:image/png;base64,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" alt="Symmetry app icon">Symmetry growth study</div><div class="label">Viral growth · Product case study</div></header>
@@ -165,11 +165,11 @@ footer img{width:24px;height:24px;object-fit:cover;border-radius:7px;vertical-al
 <p class="intro" style="font-size:16px">Start with the same number of eligible senders in each arm. The model separates invites per sender from conversion per invitee, so challenging more people only helps if each invite still converts. Change the assumptions to see how more invites and more first workouts can still yield less revenue.</p>
 <div class="calc" style="margin-top:22px">
 <div class="card"><div class="label">Illustrative cohort</div>
-<div class="field" style="margin-top:14px"><label for="senders">Eligible senders per arm</label><input id="senders" type="number" min="0" value="10000"></div>
+<div class="field" style="margin-top:14px"><label for="senders">Eligible senders per arm</label><input id="senders" type="number" min="0" step="1" value="10000"></div>
 <div class="field"><label for="invC">Control: invitees per sender</label><input id="invC" type="number" min="0" step="0.1" value="1"></div>
 <div class="field"><label for="invP">Proposed: invitees per sender (group challenge)</label><input id="invP" type="number" min="0" step="0.1" value="3"></div>
 <div class="field"><label for="newC">Control: first workouts per 100 invitees</label><input id="newC" type="number" min="0" step="0.1" value="1.5"></div>
-<div class="field"><label for="newP">Proposed: first workouts per 100 invitees</label><input id="newP" type="number" min="0" step="0.1" value="1.33"></div>
+<div class="field"><label for="newP">Proposed: first workouts per 100 invitees</label><input id="newP" type="number" min="0" step="0.01" value="1.33"></div>
 <div class="field"><label for="payC">Control: paying at day 30 (%)</label><input id="payC" type="number" min="0" max="100" step="0.5" value="10"></div>
 <div class="field"><label for="payP">Proposed: paying at day 30 (%)</label><input id="payP" type="number" min="0" max="100" step="0.5" value="10"></div>
 <div class="field"><label for="mrr">Monthly recurring revenue per payer (EUR)</label><input id="mrr" type="number" min="0" step="0.01" value="3.33"></div>
@@ -250,7 +250,13 @@ screens:[
 {t:"Leo opens the invite",p:"Leo · Guest preview",g:"Goal · Understand before installing",b:'<div class="panel"><div class="label">From Maya · 3 friends invited</div><p class="big">Train twice this week, together.</p><div class="member"><b>Maya</b><span>Organiser</span></div><div class="member"><b>Priya</b><span>Joined</span></div><div class="member"><b>Sam</b><span>Invited</span></div><p>No strength comparison required. Any routine, at your own level.</p></div><p class="note">Leo sees the group and the commitment before installing.</p>',a:["Join group challenge","Preview workout"]},
 {t:"Challenge recovered",p:"Leo · New user",g:"Goal · Install without losing the group",b:'<div class="panel"><div class="label">After install · example</div><p class="big">0 of 2 workouts</p><div class="progress"><i style="width:4%"></i></div><div class="member"><b>Maya</b><span>2 of 2</span></div><div class="member"><b>Priya</b><span>Joined</span></div><p>Pick your usual workout or an editable starter session.</p></div>',a:["Start Leo first workout","Preview workout"]},
 {t:"Leo trains",p:"Leo · Free",g:"Goal · Referred user activates",b:'<div class="panel"><div class="label">Starter session · 32 min</div><p class="big">First workout saved</p><div class="progress"><i style="width:50%"></i></div><p>Leo is now an activated new user, counted in the primary metric.</p></div>',a:["See group progress"]},
-{t:"Group progress",p:"Leo · Free",g:"Goal · Social proof pulls the rest",b:'<div class="panel"><div class="label">Week 1 · example</div><p class="big">3 of 8 workouts</p><div class="progress"><i style="width:38%"></i></div><div class="member"><b>Maya</b><span>2 of 2</span></div><div class="member"><b>Leo</b><span>1 of 2</span></div><div class="member"><b>Priya</b><span>0 of 2</span></div><div class="member"><b>Sam</b><span>Joined</span></div></div><p class="note">Maya gets one notification: Leo trained. Priya and Sam see progress, not spam.</p>',a:["Continue to Experiment 3","Leo challenges his group"]}]},
+{t:"Group progress",p:"Leo · Free",g:"Goal · Social proof pulls the rest",b:'<div class="panel"><div class="label">Week 1 · example</div><p class="big">3 of 8 workouts</p><div class="progress"><i style="width:38%"></i></div><div class="member"><b>Maya</b><span>2 of 2</span></div><div class="member"><b>Leo</b><span>1 of 2</span></div><div class="member"><b>Priya</b><span>0 of 2</span></div><div class="member"><b>Sam</b><span>Joined</span></div></div><p class="note">Maya gets one notification: Leo trained. Priya and Sam see progress, not spam.</p>',a:["Continue to Experiment 3","Leo challenges his group"]}],
+controlScreens:[
+{t:"Invite a friend",p:"Maya · Free",g:"Goal · Generic one-to-one invite",b:'<div class="panel"><div class="label">Variant A · Control</div><p class="big">Invite Leo</p><p>Send Maya a generic Symmetry link for one person. No shared challenge, routine, or group progress is attached.</p></div><p class="note">Control is one-to-one only. Priya and Sam are not included.</p>',a:["Send invite to Leo","Not now"]},
+{t:"Leo opens a generic invite",p:"Leo · Guest preview",g:"Goal · No group context before install",b:'<div class="panel"><div class="label">From Maya</div><p class="big">Join me on Symmetry</p><p>Leo sees a general app invite. He does not see a workout, a deadline, or who else has joined.</p></div><p class="note">The reason to start today is missing.</p>',a:["Install Symmetry","Preview app"]},
+{t:"Start from scratch",p:"Leo · New user",g:"Goal · Generic onboarding after install",b:'<div class="panel"><div class="label">After install · example</div><p class="big">Choose your goal</p><p>Leo starts with generic setup instead of recovering Maya challenge or a ready first session.</p></div>',a:["Start first workout","Set up profile"]},
+{t:"Leo trains",p:"Leo · Free",g:"Goal · Referred user activates",b:'<div class="panel"><div class="label">Starter session · 32 min</div><p class="big">First workout saved</p><div class="progress"><i style="width:50%"></i></div><p>Leo activated, but no group sees the progress or gets pulled in.</p></div>',a:["See individual progress"]},
+{t:"Individual progress",p:"Leo · Free",g:"Goal · No social proof loop",b:'<div class="panel"><div class="label">Week 1 · example</div><p class="big">1 workout done</p><div class="member"><b>Leo</b><span>1 workout</span></div><div class="member"><b>Maya</b><span>Not notified</span></div><p>There is no shared goal, no late-joiner pull, and no group to carry into Pro.</p></div>',a:["Continue to Experiment 3","Restart journey"]}]},
 {label:"Experiment 3 · Monetisation and next loop",title:"Pro appears after value, not before",
 text:"Leo has trained with Maya and the group. In control, he meets a generic paywall. In proposed, Pro is framed around the shared goal he already cares about: adaptive progression for every lifter in the group and rank history that keeps the challenge alive week after week. The journey closes the loop when Leo, the acquired user, becomes the next sender.",
 metric:"Paying subscribers at day 30 per 100 activated referred users. Secondary: activated users who send their own group challenge within 14 days.",
@@ -264,16 +270,19 @@ screens:[
 ];
 let exp=0,screen=0,variant="proposed",upgraded=false;
 const $=id=>document.getElementById(id);
+function currentScreens(){const e=EXPS[exp];return exp===1&&variant==="control"&&e.controlScreens?e.controlScreens:e.screens;}
 function variantNote(){
+ if(exp===1&&variant==="control")return "Variant A · Control: generic one-to-one invite, no group challenge.";
+ if(exp===1)return "Variant B · Proposed: one group challenge to multiple friends.";
  if(variant==="control")return "Control: generic flow, context is lost at this step.";
  return "Proposed: context is carried through, so the next action is obvious.";
 }
 function render(){
- const e=EXPS[exp],s=e.screens[screen];
+ const e=EXPS[exp],screens=currentScreens();if(screen>=screens.length)screen=screens.length-1;const s=screens[screen];
  document.querySelectorAll(".tab").forEach((t,i)=>t.setAttribute("aria-selected",i===exp?"true":"false"));
  $("btnControl").setAttribute("aria-pressed",variant==="control");
  $("btnProposed").setAttribute("aria-pressed",variant==="proposed");
- $("stepLabel").textContent="Screen "+(screen+1)+" of "+e.screens.length;
+ $("stepLabel").textContent="Screen "+(screen+1)+" of "+screens.length;
  const total=EXPS.reduce((n,x)=>n+x.screens.length,0);
  const done=EXPS.slice(0,exp).reduce((n,x)=>n+x.screens.length,0)+screen+1;
  $("journeyBar").style.width=Math.round(done/total*100)+"%";
@@ -302,24 +311,24 @@ function render(){
 }
 function goBack(){
  if(screen>0){screen--;}
- else if(exp>0){exp--;screen=EXPS[exp].screens.length-1;}
+ else if(exp>0){exp--;screen=(exp===1&&variant==="control"?EXPS[exp].controlScreens.length:EXPS[exp].screens.length)-1;}
  if(exp<2||screen<2)upgraded=false;
  render();
 }
 function advance(label){
  if(label==="Simulate upgrade"){upgraded=true;screen=2;render();return;}
  if(label==="Continue free"&&exp===2){upgraded=false;screen=2;render();return;}
- if(label==="Continue to Experiment 2"){exp=1;screen=0;render();return;}
- if(label==="Continue to Experiment 3"||label==="Leo challenges his group"){exp=2;screen=0;render();return;}
- if(label==="Back to Experiment 1"){exp=0;screen=0;upgraded=false;render();return;}
- if(label==="Restart"||label==="Restart journey"||label==="Restart experiment"||label==="Reset demo"){exp=0;screen=0;upgraded=false;render();return;}
+ if(label==="Continue to Experiment 2"){exp=1;screen=0;variant="proposed";render();return;}
+ if(label==="Continue to Experiment 3"||label==="Leo challenges his group"){exp=2;screen=0;variant="proposed";render();return;}
+ if(label==="Back to Experiment 1"){exp=0;screen=0;variant="proposed";upgraded=false;render();return;}
+ if(label==="Restart"||label==="Restart journey"||label==="Restart experiment"||label==="Reset demo"){exp=0;screen=0;variant="proposed";upgraded=false;render();return;}
  if(label==="Not now"){exp=1;screen=1;render();return;}
- if(screen<EXPS[exp].screens.length-1){screen++;render();}
+ if(screen<currentScreens().length-1){screen++;render();}
 }
-document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{exp=+t.dataset.exp;screen=0;if(exp!==2)upgraded=false;render();});
-$("btnControl").onclick=()=>{variant="control";render();};
-$("btnProposed").onclick=()=>{variant="proposed";render();};
-$("btnRestart").onclick=()=>{exp=0;screen=0;upgraded=false;render();};
+document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{exp=+t.dataset.exp;screen=0;variant="proposed";if(exp!==2)upgraded=false;render();});
+$("btnControl").onclick=()=>{variant="control";screen=0;upgraded=false;render();};
+$("btnProposed").onclick=()=>{variant="proposed";screen=0;upgraded=false;render();};
+$("btnRestart").onclick=()=>{exp=0;screen=0;variant="proposed";upgraded=false;render();};
 render();
 
 
@@ -360,20 +369,22 @@ const COMP=[
 $("compGrid").innerHTML=COMP.map(c=>
 `<article class="card"><div class="comphead"><img src="${LOGOS[c[1]]}" alt="${c[0]} app icon"><div><h3 style="margin:0">${c[0]}</h3><small>${c[2]}</small></div></div><h3>${c[3]}</h3><p>${c[4]}</p><p class="take"><span class="label" style="color:var(--blue)">Takeaway for Symmetry</span><br>${c[5]}</p><p style="margin-top:10px"><a href="${c[6]}">Source</a></p></article>`).join("");
 
-const fmt=n=>"EUR "+Math.round(n).toLocaleString("en-US");
+const fmt=n=>"EUR "+Math.round(Number(n.toFixed(10))).toLocaleString("en-US");
+const clean=n=>Number((Number.isFinite(n)?n:0).toFixed(10));
+function snapInput(el){const step=parseFloat(el.step)||1;let v=parseFloat(el.value);if(!Number.isFinite(v))v=parseFloat(el.min)||0;v=Math.round(v/step)*step;const min=parseFloat(el.min),max=parseFloat(el.max);if(Number.isFinite(min))v=Math.max(min,v);if(Number.isFinite(max))v=Math.min(max,v);const decimals=(String(step).split(".")[1]||"").length;el.value=decimals?v.toFixed(decimals):String(Math.round(v));}
 function calc(){
- const senders=Math.max(0,+$("senders").value||0),mrr=Math.max(0,+$("mrr").value||0);
- const invC=senders*(+$("invC").value||0),invP=senders*(+$("invP").value||0);const newC=invC*(+$("newC").value||0)/100,newP=invP*(+$("newP").value||0)/100;
- const arrC=newC*(+$("payC").value||0)/100*mrr*12,arrP=newP*(+$("payP").value||0)/100*mrr*12;
+ const senders=Math.max(0,clean(+$("senders").value||0)),mrr=Math.max(0,clean(+$("mrr").value||0));
+ const invC=clean(senders*clean(+$("invC").value||0)),invP=clean(senders*clean(+$("invP").value||0));const newC=clean(invC*clean(+$("newC").value||0)/100),newP=clean(invP*clean(+$("newP").value||0)/100);
+ const arrC=clean(newC*clean(+$("payC").value||0)/100*mrr*12),arrP=clean(newP*clean(+$("payP").value||0)/100*mrr*12);
  const max=Math.max(arrC,arrP,1);
  $("arrC").textContent=fmt(arrC);$("arrP").textContent=fmt(arrP);
  $("barC").style.width=(arrC/max*100)+"%";$("barP").style.width=(arrP/max*100)+"%";
  $("dArr").textContent=(arrP-arrC>=0?"+":"-")+fmt(Math.abs(arrP-arrC));
  $("dNew").textContent=(newP-newC>=0?"+":"")+Math.round(newP-newC).toLocaleString("en-US");
  $("dInv").textContent=(invP-invC>=0?"+":"")+Math.round(invP-invC).toLocaleString("en-US");
- $("breakeven").textContent=(newP>0&&mrr>0)?(arrC/(newP*mrr*12)*100).toFixed(2)+"%":"N/A";
+ $("breakeven").textContent=(newP>0&&mrr>0)?clean(arrC/(newP*mrr*12)*100).toFixed(2)+"%":"N/A";
 }
-["senders","invC","invP","newC","newP","payC","payP","mrr"].forEach(id=>$(id).addEventListener("input",calc));
+["senders","invC","invP","newC","newP","payC","payP","mrr"].forEach(id=>{const el=$(id);el.addEventListener("input",calc);el.addEventListener("change",()=>{snapInput(el);calc();});el.addEventListener("blur",()=>{snapInput(el);calc();});});
 $("calcReset").onclick=()=>{$("senders").value=10000;$("invC").value=1;$("invP").value=3;$("newC").value=1.5;$("newP").value=1.33;$("payC").value=10;$("payP").value=10;$("mrr").value=3.33;calc();};
 calc();
 </script></body></html>
